@@ -7,7 +7,10 @@ def min(a,b):
     return a-b
 
 def deln(a,b):
-    return a/b
+    if b==0:
+        print("error")
+    else:
+        return a/b
 
 def ymn(a,b):
     return a*b
