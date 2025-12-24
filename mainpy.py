@@ -15,22 +15,35 @@ def deln(a,b):
 def ymn(a,b):
     return a*b
 
+s=""
+y=""
+while y!= "=":
 
-c=int(input(" firsn numb:"))
-d=int(input("second numb:"))
-y=input("+,-,/,*.")
+    c=int(input(" firsn numb:"))
+    y=input("+,-,/,*.")
+
+    s=s+str(c)+y
 
 
-if y=="+":
-    r=sum(c,d)
+    print(s[0])
 
-elif y=="-":
-    r=min(c,d)
+r=s[0]
+for i in range(1, len(s)):
+    if type(s[i])!=int:
+        y=s[i]
 
-elif y=="/":
-    r=deln(c,d)
 
-elif y=="*":
-    r=ymn(c,d)
 
-print(r)
+#    if y=="+":
+#        r=sum(c,d)
+
+ #   elif y=="-":
+  #      r=min(c,d)
+
+   # elif y=="/":
+    #    r=deln(c,d)
+
+    #elif y=="*":
+     #   r=ymn(c,d)
+
+#print(r)
